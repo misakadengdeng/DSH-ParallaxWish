@@ -1,4 +1,9 @@
-# Changelog
+# ParallaxWish · Changelog
+
+## 品牌更新 · 2026-12-29
+
+- 统一使用 **ParallaxWish**，更新 DSH 中英文显示名、图标、离线演示、文档和下载包。官方仓库为 [misakadengdeng/DSH-ParallaxWish](https://github.com/misakadengdeng/DSH-ParallaxWish)。
+- 版本号与功能保持不变。沿用包名 `dsh-parallax`、工具 `parallax_review` 和原有配置，已安装用户无需迁移数据。
 
 ## v0.5.0-beta.1 · 多轮一致性与需求快照
 
@@ -13,7 +18,7 @@
 
 让 AI 不仅理解你的想法，还能记住你在当前任务中做出的决定。
 
-这是 DSH-Parallax 从意图探索走向连续任务协作的一步。
+这是 ParallaxWish 从意图探索走向连续任务协作的一步。
 
 > 从理解意图，到尊重选择，再到持续协作。
 

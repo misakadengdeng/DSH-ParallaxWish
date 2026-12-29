@@ -1,15 +1,21 @@
-# DSH-Parallax · 视差 0.5.0-beta.1
+# ParallaxWish · 0.5.0-beta.1
+
+**从一句愿望开始，让 AI 理解需求并协助实现。**
+
+*Make a wish. Let AI figure out the details.*
 
 [English](README.en.md) · [变更记录](CHANGELOG.md) · [测试说明](TESTING.md)
 
-把已经说出口的愿望变成可以核对的需求。主 Agent 提供有差异的场景和小样，视差选出值得问的一题，记录你看见并选中的内容。执行仍由主 Agent 负责。材料发现属于独立插件 Latent。
+把已经说出口的愿望变成可以核对的需求。主 Agent 提供有差异的场景和小样，ParallaxWish 选出值得问的一题，记录你看见并选中的内容。执行仍由主 Agent 负责。材料发现属于独立插件 Latent。
 
 ## 安装与升级
 
-1. 从 [GitHub 预发布](https://github.com/misakadengdeng/DSH-Parallax/releases/tag/v0.5.0-beta.1) 下载 **dsh-parallax-0.5.0-beta.1.zip**，用同页 SHA256SUMS 比对下载结果。解压，找到直接包含 package.json 和 cordis.patch.yml 的 dsh-parallax 目录。
-2. 在 DSH Desktop 的 Plugins → Add plugin 选择该目录，启用并重启。检查工具列表中是否出现 parallax_review。需要 tools、userQuestions、systemPrompt 服务。不要同时加载两个版本。
-3. 升级前保留旧目录和配置，停用旧版，再添加新版。内存中的决定不跨重启，请先记录需要保留的选择。回滚时停用新版，重新选择旧目录或 [v0.4.0-alpha.2](https://github.com/misakadengdeng/DSH-Parallax/tree/v0.4.0-alpha.2) 源码目录，重启并检查工具。
-4. 手动配置可将目录放在 ~/.dsh/local-plugins/dsh-parallax，在 ~/.dsh/profiles/desktop/package.json 的 dependencies 添加指向该绝对目录的 link: 依赖，在 dsh.profile.bundles 追加 dsh-parallax，在该 profile 的 node_modules 中创建同名目录链接。修改前备份配置。
+请从 [ParallaxWish 官方预发布页](https://github.com/misakadengdeng/DSH-ParallaxWish/releases/tag/v0.5.0-beta.1) 下载 **ParallaxWish-0.5.0-beta.1.zip**。取同页的 `SHA256SUMS` 比对安装包校验值。插件包和配置仍使用 `dsh-parallax`，已有配置和数据无需迁移。
+
+1. 升级前保留旧目录和配置，记录需要保留的临时选择并停用旧实例。不要同时加载两个版本。
+2. 解压安装包，在 DSH Desktop 的 **Plugins → Add plugin** 选择直接包含 `package.json` 和 `cordis.patch.yml` 的 `dsh-parallax` 目录。启用 ParallaxWish 并重启，检查工具列表中的 `parallax_review`。需要 `tools`、`userQuestions` 和 `systemPrompt` 服务。
+3. 回滚时停用新版，重新选择旧目录或 [0.4.0-alpha.2 安装包](https://github.com/misakadengdeng/DSH-ParallaxWish/releases/tag/v0.4.0-alpha.2) 解压后的插件目录，重启并检查工具。
+4. 手动配置时，先备份配置。将目录放在 `~/.dsh/local-plugins/dsh-parallax`。在 `~/.dsh/profiles/desktop/package.json` 的 `dependencies` 中添加指向该绝对目录的 `link:` 依赖，在 `dsh.profile.bundles` 追加 `dsh-parallax`，并在该 profile 的 `node_modules` 中创建同名目录链接。
 
 零新增运行依赖和 API Key。Node 20、22、24 测试的是插件本身。真实 SDK 与工具运行时使用 Node 24、DSH 0.3.0-rc.1 和 rc.4，回答由测试提供。没有做本版 Desktop 安装、模型自主调用或实际外发测试。
 

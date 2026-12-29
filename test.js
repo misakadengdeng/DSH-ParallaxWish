@@ -199,7 +199,7 @@ function flowScenario(){
  return {a,run,seen,start,cont,close,next,pick:i=>{pick=i}}
 }
 
-test('视差接力：已选过的内容不重问，只问下一处不同',async()=>{
+test('ParallaxWish 任务接力：已选过的内容不重问，只问下一处不同',async()=>{
  const s=flowScenario()
  const first=await s.start()
  assert.deepEqual(first.continuity.choices,[{id:'family',label:'三张都放，大家自己挑'}])

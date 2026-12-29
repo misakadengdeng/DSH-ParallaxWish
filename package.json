@@ -1,26 +1,27 @@
 {
   "name": "dsh-parallax",
   "version": "0.5.0-beta.1",
-  "description": "视差 · 从已表达的愿望出发，用小样澄清需求并保持多轮选择一致。",
+  "description": "ParallaxWish · 从一句愿望开始，让 AI 理解需求并协助实现。DeepSeek Harness 许愿式编程插件。用小样澄清已表达的需求，核对多轮选择和修改。",
   "license": "MIT",
   "keywords": [
     "dsh",
     "deepseek-harness",
     "cordis",
-    "parallax",
+    "parallaxwish",
     "clarification",
     "plugin"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/misakadengdeng/DSH-Parallax"
+    "url": "https://github.com/misakadengdeng/DSH-ParallaxWish"
   },
   "type": "module",
   "main": "./index.js",
   "exports": {
     ".": "./index.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
   },
   "dsh": {
     "bundle": {
@@ -44,6 +45,9 @@
     "demo.html",
     "example.json",
     "family.json",
-    "site.json"
-  ]
+    "site.json",
+    "locale/*.json",
+    "docs/icon.png"
+  ],
+  "icon": "./docs/icon.png"
 }
