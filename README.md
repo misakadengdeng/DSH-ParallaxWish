@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="docs/cover.png" alt="DSH-Parallax · 许愿式编程" width="420">
+  <img src="docs/cover.png" alt="ParallaxWish · 许愿式编程" width="420">
 </p>
 
-# ◈ DSH-Parallax · 视差
+# ◈ ParallaxWish
 
-## 许愿式编程，让 AI 主动读懂你的想法。
+## 从一句愿望开始，让 AI 理解需求并协助实现。
 
 **你只需要说人话，剩下的交给 AI。**
 
 *Make a wish. Let AI figure out the details.*
+
+[English](README.en.md) · [下载 0.4.0-alpha.2](https://github.com/misakadengdeng/DSH-ParallaxWish/releases/tag/v0.4.0-alpha.2) · [试用 0.5.0-beta.1](https://github.com/misakadengdeng/DSH-ParallaxWish/releases/tag/v0.5.0-beta.1) · [变更记录](CHANGELOG.md)
 
 ---
 
@@ -28,7 +30,7 @@
 
 **那就先许个愿吧。**
 
-Parallax 是一款为 DeepSeek Harness（DSH）设计的许愿式编程辅助插件。
+ParallaxWish 是一款为 DeepSeek Harness（DSH）设计的许愿式编程辅助插件。
 
 它帮助 AI 主动探索你的需求，将模糊的愿望逐渐转化为更加明确、可执行的开发目标。
 
@@ -44,7 +46,7 @@ Parallax 是一款为 DeepSeek Harness（DSH）设计的许愿式编程辅助插
 
 > 我想做一个拥有情绪的 AI。
 
-Parallax 可以引导 AI 主动探索你的想法。
+ParallaxWish 可以引导 AI 主动探索你的想法。
 
 **🤖 你希望 AI 的情绪体现在哪些地方？**
 
@@ -63,9 +65,9 @@ Parallax 可以引导 AI 主动探索你的想法。
 
 ---
 
-## 🧠 为什么选择 Parallax？
+## 🧠 为什么选择 ParallaxWish？
 
-| 常见 AI 编程体验 | Parallax 追求的体验 |
+| 常见 AI 编程体验 | ParallaxWish 追求的体验 |
 |---|---|
 | 用户学习如何编写提示词 | AI 主动探索用户意图 |
 | 用户提前整理详细需求 | 从一句愿望开始 |
@@ -77,7 +79,7 @@ Parallax 可以引导 AI 主动探索你的想法。
 
 > 从理解意图，到尊重选择，再到持续协作。
 
-**0.4 实验版：选过的不用再选。** 同一件正在做的事里，视差可以记住你在例子里点过的选项。你只想换一处，它就只重新确认那一处；其他选择照旧。不确定就先看看一小段草稿。结束这件事后，新话题不会沿用它的选择。
+**0.4 实验版：选过的不用再选。** 同一件正在做的事里，ParallaxWish 可以记住你在例子里点过的选项。你只想换一处，它就只重新确认那一处；其他选择照旧。不确定就先看看一小段草稿。结束这件事后，新话题不会沿用它的选择。
 
 - **多步骤任务连续性** — 同一任务中保留已确认的选择；进入下一阶段时不再重问已经确定的内容。
 - **局部修改** — 只改一处时只重新确认那一处，其他已确认的选择继续保留。
@@ -127,7 +129,7 @@ Parallax 可以引导 AI 主动探索你的想法。
 
 如果一个人不懂编程、不懂提示词，甚至无法准确描述自己的需求，他是否也应该拥有实现自己想法的机会？
 
-于是，Parallax 诞生了。
+于是，ParallaxWish 诞生了。
 
 许愿式编程，是我们探索这个问题的第一步。
 
@@ -145,7 +147,11 @@ Parallax 可以引导 AI 主动探索你的想法。
 
 **要求**：DSH `0.3.0-rc.1` 及以上（在 0.3.0-rc.1 上实测）；宿主的 `tools`、`systemPrompt`、`userQuestions` 三个服务可用（DSH 默认都带）。没有额外 npm 依赖。
 
-**方式 A — 插件页**：在 DSH 的 **Plugins > Add plugin** 里选本目录（`dsh-parallax`）。
+本页介绍主分支 0.4.0-alpha.2。请从 [ParallaxWish 官方预发布页](https://github.com/misakadengdeng/DSH-ParallaxWish/releases/tag/v0.4.0-alpha.2) 下载 **ParallaxWish-0.4.0-alpha.2.zip**。需要多轮需求快照和撤销功能时，请按 [Beta 版说明](https://github.com/misakadengdeng/DSH-ParallaxWish/releases/tag/v0.5.0-beta.1) 安装。
+
+**方式 A — 插件页**：解压后在 DSH 的 **Plugins > Add plugin** 中选择直接包含 `package.json` 和 `cordis.patch.yml` 的目录，启用 ParallaxWish 并重启。升级前请保留原目录和配置，停用旧版，避免同时加载两份。
+
+为兼容已有安装，插件包和配置仍使用 `dsh-parallax`，无需改名或迁移数据。
 
 **方式 B — 手动**：
 
@@ -158,7 +164,7 @@ Parallax 可以引导 AI 主动探索你的想法。
 
 装好后，工具表里会多出 `parallax_review`，系统提示里会多一段澄清引导（`parallax:guide`）。
 
-**用的时候不用学提示词。** 像平常一样说你想做什么。弹出选择框时，选一个更像你想要的例子；都不像，可以自己说，也可以先不选。如果补充太长，视差不会只拿前半段来改。你可以在聊天里换成一句话，说最想改的那一点。
+**用的时候不用学提示词。** 像平常一样说你想做什么。弹出选择框时，选一个更像你想要的例子；都不像，可以自己说，也可以先不选。如果补充太长，ParallaxWish 不会只拿前半段来改。你可以在聊天里换成一句话，说最想改的那一点。
 
 **配置**：`{ guide: false }` 可关闭注入系统提示的那段引导（工具仍然可用）。
 
@@ -234,6 +240,6 @@ $env:ELECTRON_RUN_AS_NODE = "1"
 
 **让用户负责许愿，让 AI 负责寻找通往愿望的路。**
 
-**DSH-Parallax · 视差**
+**ParallaxWish**
 
 *Bridging the gap between what you say and what you mean.*

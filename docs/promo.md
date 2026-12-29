@@ -1,4 +1,10 @@
-# DSH-Parallax · 宣传文案
+# ParallaxWish · 宣传文案
+
+从一句愿望开始，让 AI 理解需求并协助实现。
+
+*Make a wish. Let AI figure out the details.*
+
+[官方仓库](https://github.com/misakadengdeng/DSH-ParallaxWish) · [下载 ParallaxWish](https://github.com/misakadengdeng/DSH-ParallaxWish/releases)
 
 ## 产品定位的三个层次
 
@@ -24,19 +30,19 @@
 
 ## GitHub 仓库简介
 
-> ✨ 许愿式编程（Wish-driven Coding）｜让 AI 主动探索你的真实需求。基于信息熵与风险优先级的 DeepSeek Harness 插件，从一句天马行空的愿望开始，逐步明确可执行的开发目标。你只需要说人话，剩下的交给 AI。
+> ✨ ParallaxWish · 从一句愿望开始，让 AI 理解需求并协助实现。适用于 DeepSeek Harness 的许愿式编程插件，通过具体场景和小样澄清需求，按风险与信息熵筛选问题。Make a wish. Let AI figure out the details.
 
 ## DSH 插件市场简介
 
-> ✨ 开启许愿式编程！不知道怎么写提示词？有想法却不知道如何实现？Parallax 让 AI 主动探索你的需求，通过直观实例、智能提问和多方案选择，帮你把模糊的愿望变成明确的开发方向。原生交互，无需额外 API Key。
+> ✨ ParallaxWish · 许愿式编程。有想法却不知道如何实现？让 AI 主动探索你的需求，通过直观实例、智能提问和多方案选择，帮你把模糊的愿望变成明确的开发方向。原生交互，无需额外 API Key。
 
 ## GitHub 社区推广标题
 
-> 【开源】DSH-Parallax：我想让 AI 编程变成许愿，于是做了这个插件。
+> 【开源】ParallaxWish：我想让 AI 编程变成许愿，于是做了这个插件。
 
 ## DSH 社区推广标题
 
-> 【许愿式编程】以后能不能只负责许愿，让大模型自己搞清楚怎么实现？
+> 【ParallaxWish · 许愿式编程】以后能不能只负责许愿，让大模型自己搞清楚怎么实现？
 
 ## 宣传海报主文案
 
@@ -44,9 +50,9 @@
 >
 > **AI 负责脚踏实地。**
 >
-> DSH-Parallax · 视差
+> ParallaxWish
 >
-> 从一句愿望，开始你的创造。
+> 从一句愿望开始，让 AI 理解需求并协助实现。
 
 ## 社区发布帖开头
 
@@ -64,11 +70,9 @@
 >
 > 于是，我开始尝试开发这个插件。
 >
-> 它叫 **Parallax，中文名叫视差。**
+> 它叫 **ParallaxWish**。
 >
-> 因为即使面对同一件事，人类与 AI 站在不同的位置，看到的东西也可能不同。
->
-> 而我希望，能够一点一点地缩小这种视差。
+> 面对同一句愿望，人和 AI 想到的画面可能不同。我希望 AI 先拿出具体的例子，让你看一看、选一选，再把想法变成清楚的需求。
 
 ## 备选金句
 

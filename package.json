@@ -1,26 +1,27 @@
 {
   "name": "dsh-parallax",
   "version": "0.4.0-alpha.2",
-  "description": "许愿式编程（Wish-driven Coding）：让 AI 主动探索你的真实需求。DSH 需求澄清插件（视差）。",
+  "description": "ParallaxWish · 从一句愿望开始，让 AI 理解需求并协助实现。DeepSeek Harness 许愿式编程插件。通过具体场景和小样澄清需求，在当前任务中保留已确认的选择。",
   "license": "MIT",
   "keywords": [
     "dsh",
     "deepseek-harness",
     "cordis",
-    "parallax",
+    "parallaxwish",
     "clarification",
     "plugin"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/misakadengdeng/DSH-Parallax"
+    "url": "https://github.com/misakadengdeng/DSH-ParallaxWish"
   },
   "type": "module",
   "main": "./index.js",
   "exports": {
     ".": "./index.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
   },
   "dsh": {
     "bundle": {
@@ -30,5 +31,6 @@
   "scripts": {
     "test": "node --test test.js",
     "demo": "node build-demo.js"
-  }
+  },
+  "icon": "./docs/icon.png"
 }
